@@ -1,0 +1,7 @@
+ultralytics>=8.3
+opencv-python
+numpy
+pytest
+# ZED X SDK modu: pyzed, ZED SDK kurulumundaki get_python_api.py ile gelir (pip ile değil)
+# Jetson: opencv-python yerine sistem OpenCV (GStreamer destekli) kullanmak için venv --system-site-packages
+PySide6            # yalnız --arayuz (masaüstü uygulaması) için
